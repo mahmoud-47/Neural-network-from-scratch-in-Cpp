@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1732458194 source:c:\users\student\documents\c-c++\nn-deepl\neural_network.cpp
+	<math.h>
+	<iostream>
+	"neural_network.h"
+
+1732458203 c:\users\student\documents\c-c++\nn-deepl\neural_network.h
+	"matrix.h"
+
+1732457981 c:\users\student\documents\c-c++\nn-deepl\matrix.h
+	<string>
+	<iostream>
+	<ostream>
+
+1732459316 source:c:\users\student\documents\c-c++\nn-deepl\main.cpp
+	<iostream>
+	<math.h>
+	<fstream>
+	<sstream>
+	<vector>
+	<iomanip>
+	"matrix.h"
+	"neural_network.h"
+
+1732458219 source:c:\users\student\documents\c-c++\nn-deepl\matrix.cpp
+	<random>
+	<chrono>
+	"matrix.h"
+
